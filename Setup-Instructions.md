@@ -1,3 +1,41 @@
+## Table of Contents
+
+- [Getting Started](#getting-started)
+  - [Setup Geocoding Service](#setup-geocoding-service)
+    - [Sign Up for MapQuest](#sign-up-for-mapquest)
+    - [Create a New Application](#create-a-new-application)
+  - [Setup SMTP Service](#setup-smtp-service)
+    - [Sign Up for Mailtrap](#sign-up-for-mailtrap)
+    - [Create a New Inbox](#create-a-new-inbox)
+  - [Setup Postman](#setup-postman)
+    - [Download and Install Postman](#download-and-install-postman)
+    - [Import the Postman Collection](#import-the-postman-collection)
+- [Local Setup](#local-setup)
+  - [Prerequisites](#prerequisites)
+  - [Clone the Repository](#clone-the-repository)
+  - [API Server Setup](#api-server-setup)
+    - [Install Dependencies](#install-dependencies)
+    - [Configure Environment Variables](#configure-environment-variables)
+    - [Start the API Server](#start-the-api-server)
+  - [UI Setup](#ui-setup)
+    - [Install UI Dependencies](#install-ui-dependencies)
+    - [Configure API Endpoint](#configure-api-endpoint)
+    - [Start the UI Development Server](#start-the-ui-development-server)
+    - [Verify the Setup](#verify-the-setup)
+- [Kubernetes Setup](#kubernetes-setup)
+  - [Prerequisites for Kubernetes](#prerequisites-for-kubernetes)
+  - [Deploying on Kubernetes](#deploying-on-kubernetes)
+  - [Configuration Options for Kubernetes](#configuration-options-for-kubernetes)
+- [Cloud Deployment](#cloud-deployment)
+  - [Supported Cloud Platforms](#supported-cloud-platforms)
+  - [Deploying to Azure](#deploying-to-azure)
+  - [Deploying to AWS](#deploying-to-aws)
+  - [Deploying to Google Cloud](#deploying-to-google-cloud)
+  - [Environment Variables for Cloud](#environment-variables-for-cloud)
+- [Common Issues & Troubleshooting](#common-issues--troubleshooting)
+  - [Common Setup Issues](#common-setup-issues)
+
+---
 ## Getting Started
 Before diving into the setup of the devcamper project, there are several essential services and tools that you need to sign up for and configure. These services provide the necessary API keys and credentials that are crucial for the application to function correctly. Additionally, having a tool like Postman will greatly enhance your ability to test and interact with the API endpoints effectively. Below, you will find detailed instructions on how to set up each of these services.
 
