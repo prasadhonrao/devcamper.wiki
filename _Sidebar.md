@@ -1,7 +1,7 @@
 # DevCamper WiKi
 
 ## [Introduction](https://github.com/prasadhonrao/devcamper/wiki/Introduction)
-- [Project Overview](https://github.com/prasadhonrao/devcamper/wiki/Project-Overview)
+- [DevCamper Overview](https://github.com/prasadhonrao/devcamper/wiki/DevCamper-Overview)
 - [Features](https://github.com/prasadhonrao/devcamper/wiki/Features)
 - [Tech Stack](https://github.com/prasadhonrao/devcamper/wiki/Tech-Stack)
 
