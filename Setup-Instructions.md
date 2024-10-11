@@ -54,7 +54,7 @@ Before starting, make sure you have the following installed on your machine:
 
 ### API Server Setup
 
-#### Step 1: Clone the Repository
+#### Clone the Repository
 
 Start by cloning the devcamper repository to your local machine:
 
@@ -64,7 +64,7 @@ cd devcamper
 cd api
 ```
 
-#### Step 2: Install API Dependencies
+#### Install Dependencies
 
 Once inside the `api` directory, run the following command to install the necessary dependencies for the API server:
 
@@ -74,7 +74,7 @@ npm install
 
 This will download all the packages listed in the `package.json` file.
 
-#### Step 3: Configure Environment Variables
+#### Configure Environment Variables
 
 Create a `.env` file in the root of the `api` directory and add the following environment variables. Replace the placeholders with your actual values:
 
@@ -113,7 +113,7 @@ from_email=<your_email>  # Email address to send emails from
 from_name=<your_name>  # Name to display in the sender field
 ```
 
-#### Step 4: Start the API Server
+#### Start the API Server
 
 To start the API server in development mode, run:
 
