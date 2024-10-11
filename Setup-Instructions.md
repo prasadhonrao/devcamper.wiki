@@ -74,7 +74,7 @@ npm install
 
 This will download all the packages listed in the `package.json` file.
 
-### Step 3: Configure Environment Variables
+#### Step 3: Configure Environment Variables
 
 Create a `.env` file in the root of the `api` directory and add the following environment variables. Replace the placeholders with your actual values:
 
@@ -113,7 +113,7 @@ from_email=<your_email>  # Email address to send emails from
 from_name=<your_name>  # Name to display in the sender field
 ```
 
-### Step 4: Start the API Server
+#### Step 4: Start the API Server
 
 To start the API server in development mode, run:
 
@@ -129,7 +129,7 @@ npm start
 
 Once the server starts successfully, it should be accessible at `http://localhost:5000`.
 
-### Troubleshooting
+#### Troubleshooting
 
 - If you encounter issues starting the server, check the console for error messages and ensure that your environment variables are set correctly.
 - Make sure MongoDB is running before starting the API server.
