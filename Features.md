@@ -1,5 +1,3 @@
-# DevCamper Features
-
 DevCamper is a comprehensive web application designed for developers to find and review coding bootcamps. It comes with a rich set of features that provide functionality for different roles: users, publishers, and administrators.
 
 ## 1. User Features
