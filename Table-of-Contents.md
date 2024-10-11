@@ -1,5 +1,3 @@
-# Table of Contents
-
 ## [Introduction](https://github.com/prasadhonrao/devcamper/wiki/Introduction)
 - [Overview](https://github.com/prasadhonrao/devcamper/wiki/Overview)
 - [Features](https://github.com/prasadhonrao/devcamper/wiki/Features)
