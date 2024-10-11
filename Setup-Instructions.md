@@ -52,9 +52,7 @@ Before starting, make sure you have the following installed on your machine:
 - **Node.js**: Download and install Node.js from [here](https://nodejs.org/).
 - **MongoDB**: Ensure that MongoDB is installed and running on your local machine. You can find installation instructions [here](https://docs.mongodb.com/manual/installation/).
 
-### API Server Setup
-
-#### Clone the Repository
+### Clone the Repository
 
 Start by cloning the devcamper repository to your local machine:
 
@@ -63,6 +61,9 @@ git clone https://github.com/prasadhonrao/devcamper
 cd devcamper
 cd api
 ```
+
+### API Server Setup
+
 
 #### Install Dependencies
 
@@ -129,10 +130,42 @@ npm start
 
 Once the server starts successfully, it should be accessible at `http://localhost:5000`.
 
-#### Troubleshooting
+### UI Setup
 
-- If you encounter issues starting the server, check the console for error messages and ensure that your environment variables are set correctly.
-- Make sure MongoDB is running before starting the API server.
+#### Install UI Dependencies
+
+Navigate to the 'ui' directory and install the necessary dependencies for the front-end application using npm:
+
+```bash
+cd ui
+npm install
+```
+
+This command will download all the packages listed in the `package.json` file, which are required to run the UI.
+
+#### Configure API Endpoint
+
+Before starting the UI, you need to configure the API endpoint that the front-end application will communicate with. Open the `.env` file (or create one if it doesn't exist) in the root of the `ui` directory and add the following variable:
+
+```env
+REACT_APP_API_URL=http://localhost:5000
+```
+
+Make sure to replace `http://localhost:5000` with the actual URL of your API if it differs.
+
+#### Start the UI Development Server
+
+To run the front-end application in development mode, use the following command:
+
+```bash
+npm start
+```
+
+This command will start the React development server, and the application should automatically open in your default web browser at `http://localhost:3000`.
+
+#### Verify the Setup
+
+Once the UI is running, verify that it can communicate with the API. You can do this by checking if the application displays data fetched from the API. If everything is configured correctly, you should see the bootcamp listings or any other relevant data.
 
 ---
 
@@ -141,12 +174,16 @@ Once the server starts successfully, it should be accessible at `http://localhos
 - [Deploying on Kubernetes](https://github.com/prasadhonrao/devcamper/wiki/Deploying-on-Kubernetes)
 - [Configuration Options for Kubernetes](https://github.com/prasadhonrao/devcamper/wiki/Kubernetes-Configuration)
 
+---
+
 ## Cloud Deployment
 - [Supported Cloud Platforms](https://github.com/prasadhonrao/devcamper/wiki/Cloud-Deployment-Platforms)
 - [Deploying to Azure](https://github.com/prasadhonrao/devcamper/wiki/Deploying-to-Azure)
 - [Deploying to AWS](https://github.com/prasadhonrao/devcamper/wiki/Deploying-to-AWS)
 - [Deploying to Google Cloud](https://github.com/prasadhonrao/devcamper/wiki/Deploying-to-Google-Cloud)
 - [Environment Variables for Cloud](https://github.com/prasadhonrao/devcamper/wiki/Environment-Variables-Setup-Cloud)
+
+---
 
 ## Common Issues & Troubleshooting
 - [Common Setup Issues](https://github.com/prasadhonrao/devcamper/wiki/Common-Setup-Issues)
