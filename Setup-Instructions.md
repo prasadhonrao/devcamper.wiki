@@ -41,10 +41,100 @@ Postman is an essential tool for testing APIs. It allows you to send requests to
 
 By completing these prerequisite steps, you will have the necessary accounts and tools set up to begin working with the **DevCamper API**. If you encounter any issues during the setup process, please refer to the documentation or support resources provided by the respective services.
 
+---
+
 ## Local Setup
-- [Installation Guide](https://github.com/prasadhonrao/devcamper/wiki/Local-Installation-Guide)
-- [Running the Application Locally](https://github.com/prasadhonrao/devcamper/wiki/Running-the-Application-Locally)
-- [Environment Variables Setup for Local](https://github.com/prasadhonrao/devcamper/wiki/Environment-Variables-Setup-Local)
+
+### Prerequisites
+
+Before starting, make sure you have the following installed on your machine:
+
+- **Node.js**: Download and install Node.js from [here](https://nodejs.org/).
+- **MongoDB**: Ensure that MongoDB is installed and running on your local machine. You can find installation instructions [here](https://docs.mongodb.com/manual/installation/).
+
+### API Server Setup
+
+#### Step 1: Clone the Repository
+
+Start by cloning the devcamper repository to your local machine:
+
+```bash
+git clone https://github.com/prasadhonrao/devcamper
+cd devcamper
+cd api
+```
+
+#### Step 2: Install API Dependencies
+
+Once inside the `api` directory, run the following command to install the necessary dependencies for the API server:
+
+```bash
+npm install
+```
+
+This will download all the packages listed in the `package.json` file.
+
+### Step 3: Configure Environment Variables
+
+Create a `.env` file in the root of the `api` directory and add the following environment variables. Replace the placeholders with your actual values:
+
+```env
+# Server configuration
+port=5000
+node_env=development
+
+# Database configuration
+mongodb_host=localhost
+mongodb_port=27017
+mongodb_username=''  # Leave empty if you are not using authentication
+mongodb_password=''  # Leave empty if you are not using authentication
+mongodb_db_name=devcamper-db
+mongodb_db_param=''  # Additional parameters if required
+
+# Geocoder configuration
+geocoder_provider=mapquest
+geocoder_api_key=<your_api_key>  # Get your API key from https://developer.mapquest.com/
+
+# File upload configuration
+file_upload_path=./public/uploads
+max_file_upload=1000000  # Maximum file upload size in bytes
+
+# JWT configuration
+jwt_secret=<your_secret>  # The secure key generated in Step 5
+jwt_expire=30d  # JWT expiration time
+jwt_cookie_expire=30  # Expiration time for cookies in days
+
+# Email configuration
+smtp_host=<host_name>  # Example: smtp.mailtrap.io
+smtp_port=<host_port>  # Example: 2525
+smtp_email=<your_email>  # Your Mailtrap email
+smtp_password=<your_password>  # Your Mailtrap password
+from_email=<your_email>  # Email address to send emails from
+from_name=<your_name>  # Name to display in the sender field
+```
+
+### Step 4: Start the API Server
+
+To start the API server in development mode, run:
+
+```bash
+npm run dev
+```
+
+For production mode, run:
+
+```bash
+npm start
+```
+
+Once the server starts successfully, it should be accessible at `http://localhost:5000`.
+
+### Troubleshooting
+
+- If you encounter issues starting the server, check the console for error messages and ensure that your environment variables are set correctly.
+- Make sure MongoDB is running before starting the API server.
+
+---
 
 ## Kubernetes Setup
 - [Prerequisites for Kubernetes](https://github.com/prasadhonrao/devcamper/wiki/Kubernetes-Prerequisites)
