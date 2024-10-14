@@ -1,7 +1,3 @@
-Welcome to the **DevCamper Wiki**! This wiki contains all the necessary information to help you understand, set up, and contribute to the DevCamper project.
-
-## About DevCamper
-
 DevCamper is a web application created to help users discover, rate, and review coding bootcamps. The platform provides a comprehensive solution for users to search for bootcamps based on location, browse reviews from other users, and submit their own feedback. Its primary goal is to provide a resource for aspiring coders to find the right bootcamp for their needs.
 
 Built using the MERN stack, the application leverages MongoDB, Express.js, React, and Node.js to deliver a full-stack experience. On the backend, Express.js and MongoDB are utilized to handle API requests and manage data storage. Meanwhile, the frontend is powered by React, which provides a dynamic and responsive user interface.
@@ -13,15 +9,3 @@ Designed with a responsive layout, the application is accessible on both mobile 
 Additional features include a file upload system, enabling users to upload images of bootcamps alongside their reviews. The platform also incorporates email functionality, automatically sending welcome emails to users when they sign up for an account.
 
 With a focus on user-friendliness, the interface is clean and intuitive, ensuring easy navigation and a pleasant experience for all users.
-
-## Features
-
-- **Search for Bootcamps by Location**: Users can search for coding bootcamps based on their geographic location.
-- **User Authentication and Authorization**: Secure login system using JWT tokens to ensure only authenticated users can submit reviews.
-- **User Reviews and Ratings**: View reviews and ratings from other users, and submit your own feedback.
-- **MapQuest Geocoding API Integration**: Converts addresses to geographic coordinates for accurate location-based search functionality.
-- **Image Upload**: Publishers can upload multiple images of bootcamps while creating it.
-- **Email Functionality**: Sends welcome emails to users upon successful sign-up.
-- **MERN Stack Architecture**: Built using MongoDB, Express.js, React, and Node.js for a full-stack web application.
-- **Responsive Design**: Optimized for both mobile and desktop devices with a responsive layout.
-- **Intuitive User Interface**: Clean, easy-to-use interface for smooth navigation.
