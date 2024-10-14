@@ -88,7 +88,13 @@ By completing these prerequisite steps, you will have the necessary accounts and
 Before starting, make sure you have the following installed on your machine:
 
 - **Node.js**: Download and install Node.js from [here](https://nodejs.org/).
-- **MongoDB**: Ensure that MongoDB is installed and running on your local machine. You can find installation instructions [here](https://docs.mongodb.com/manual/installation/).
+- **MongoDB**: Ensure that MongoDB is installed and running on your local machine. You can find installation instructions [here](https://docs.mongodb.com/manual/installation/) or you can use below instructions to create an instance using Docker.
+
+### Install MongoDB
+
+```bash
+docker run -d -p 27017:27017 --name devcamper-db mongo
+```
 
 ### Clone the Repository
 
