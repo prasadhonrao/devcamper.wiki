@@ -93,7 +93,10 @@ Before starting, make sure you have the following installed on your machine:
 ### Install MongoDB
 
 ```bash
-docker run -d -p 27017:27017 --name devcamper-db mongo
+docker run -d -p 27017:27017 --name devcamper-db \
+-e MONGO_INITDB_ROOT_USERNAME=admin \
+-e MONGO_INITDB_ROOT_PASSWORD=password \
+mongo
 ```
 
 ### Clone the Repository
