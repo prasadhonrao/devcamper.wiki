@@ -161,6 +161,20 @@ from_email=<your_email>  # Email address to send emails from
 from_name=<your_name>  # Name to display in the sender field
 ```
 
+### Seed the Database
+
+Run the following command to seed the database with bootcamps, courses, and users.
+
+```bash
+node run data:import
+```
+
+### Validate the Data in MongoDB Compass
+
+1. Open MongoDB Compass and connect
+2. Select the `devcamper-db` database
+3. Verify that the `bootcamps`, `courses`, and `users` collections have been created and populated with data.
+
 #### Start the API Server
 
 To start the API server in development mode, run:
@@ -173,6 +187,14 @@ For production mode, run:
 
 ```bash
 npm start
+```
+
+### Cleanup the Database
+
+Run the following command to delete all data from the database. This will remove all bootcamps, courses, and users.
+
+```bash
+node run data:delete
 ```
 
 Once the server starts successfully, it should be accessible at `http://localhost:5000`.
