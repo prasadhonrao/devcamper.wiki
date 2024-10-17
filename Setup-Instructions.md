@@ -217,7 +217,7 @@ This command will download all the packages listed in the `package.json` file, w
 Before starting the UI, you need to configure the API endpoint that the front-end application will communicate with. Open the `.env` file (or create one if it doesn't exist) in the root of the `ui` directory and add the following variable:
 
 ```env
-REACT_APP_API_URL=http://localhost:5000
+REACT_APP_DEVCAMPER_BASE_API_URI=http://localhost:5000
 ```
 
 Make sure to replace `http://localhost:5000` with the actual URL of your API if it differs.
