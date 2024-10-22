@@ -1,6 +1,6 @@
 DevCamper is built using a modern and efficient tech stack that includes both frontend and backend technologies. These technologies work together to provide a responsive, secure, and scalable platform for users, publishers, and admins.
 
-## 1. Frontend
+## Frontend
 
 The frontend of the DevCamper application is built using the following technologies:
 
@@ -11,7 +11,7 @@ The frontend of the DevCamper application is built using the following technolog
 - **React Bootstrap:** A popular front-end framework used in conjunction with React to build responsive, mobile-first pages and components with pre-built design elements.
 - **Responsive Design:** The application is built with responsiveness in mind, ensuring compatibility across mobile, tablet, and desktop devices.
 
-## 2. Backend
+## Backend
 
 The backend of the DevCamper application handles all server-side logic, database interactions, and API management. The key technologies used are:
 
@@ -21,7 +21,7 @@ The backend of the DevCamper application handles all server-side logic, database
 - **Mongoose:** An Object Data Modeling (ODM) library for MongoDB, Mongoose is used to create models and enforce schema validation in the database.
 - **MapQuest Geocoding API:** This service converts addresses into geographic coordinates, which is used for location-based search functionality in the application.
 
-## 3. Authentication & Security
+## Authentication & Security
 
 Ensuring secure user sessions and data privacy is critical for DevCamper. We use the following tools and methods:
 
@@ -30,7 +30,7 @@ Ensuring secure user sessions and data privacy is critical for DevCamper. We use
 - **Helmet.js:** Adds basic security headers to the Express.js app to enhance security.
 - **CORS (Cross-Origin Resource Sharing):** Configured to manage secure interactions between the frontend (React) and backend (Node/Express) when they run on different domains.
 
-## 4. DevOps & Deployment
+## DevOps & Deployment
 
 For smooth deployment and continuous integration/continuous deployment (CI/CD) processes, we utilize:
 
@@ -39,7 +39,7 @@ For smooth deployment and continuous integration/continuous deployment (CI/CD) p
 - **Docker:** Containers are used to create consistent and reproducible environments, especially for development and deployment.
 - **Kubernetes (Future Consideration):** For scaling and managing containerized applications, Kubernetes may be introduced as a future enhancement for more advanced infrastructure needs.
 
-## 5. Development & Tools
+## Development & Tools
 
 To improve efficiency during development, we rely on the following tools:
 
@@ -47,7 +47,7 @@ To improve efficiency during development, we rely on the following tools:
 - **Nodemon:** A utility that automatically restarts the Node.js server when file changes are detected, making development faster and easier.
 - **Postman:** Used for API testing and development, Postman helps ensure that the REST API functions as expected.
 
-## 6. Other Services
+## Other Services
 
 Some additional services used in the application include:
 
