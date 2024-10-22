@@ -87,7 +87,7 @@ If you're developing the DevCamper project, you might encounter situations where
 
 ---
 
-## 2. Other Common Issues
+## Other Common Issues
 
 (You can add more sections for different common problems in this part of the Troubleshooting Guide.)
 
