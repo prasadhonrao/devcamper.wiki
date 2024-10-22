@@ -1,17 +1,5 @@
 **DevCamper** is a full-stack bootcamp directory application with extensive features for both users and administrators. It provides a platform where users can search for coding bootcamps, read reviews, and leave their feedback. On the other hand, bootcamp administrators can manage bootcamp details, courses, and reviews.
 
-## Table of Contents
-
-- [User Features](#user-features)
-- [Bootcamp Features](#bootcamp-features)
-- [Course Features](#course-features)
-- [Admin Features](#admin-features)
-- [Authentication and Security](#authentication-and-security)
-- [API Documentation](#api-documentation)
-- [Other Features](#other-features)
-
----
-
 ## User Features
 
 1. **Browse Bootcamps**:  
