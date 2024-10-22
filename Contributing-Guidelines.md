@@ -2,24 +2,6 @@ We welcome and appreciate contributions to the **DevCamper** project! Whether yo
 
 Please take a moment to review these guidelines to ensure a smooth and effective contribution process.
 
-## Table of Contents
-
-- [How to Contribute](#how-to-contribute)
-  - [Reporting Issues](#reporting-issues)
-  - [Feature Requests](#feature-requests)
-- [Code of Conduct](#code-of-conduct)
-- [Contributing to Code](#contributing-to-code)
-  - [Forking the Repository](#forking-the-repository)
-  - [Creating a Branch](#creating-a-branch)
-  - [Making Your Changes](#making-your-changes)
-  - [Commit Messages](#commit-messages)
-  - [Submitting a Pull Request](#submitting-a-pull-request)
-- [Code Style Guidelines](#code-style-guidelines)
-- [Testing](#testing)
-- [Documentation](#documentation)
-- [Join the Discussion](#join-the-discussion)
-
----
 
 ## How to Contribute
 
