@@ -1,10 +1,10 @@
 This guide will help you resolve some of the common issues encountered while running the DevCamper project. Each section provides step-by-step instructions to diagnose and fix problems.
 
-### 1. How to Find and Kill Processes Running on Port 3000 and 5000
+## How to Find and Kill Processes Running on Port 3000 and 5000
 
 If you're developing the DevCamper project, you might encounter situations where port `3000` (commonly used for the React frontend) or port `5000` (commonly used for the API backend) is already in use by another process. Below are steps for **MacOS/Linux**, **Windows**, and **PowerShell** to identify and stop the processes occupying these ports.
 
-#### **For MacOS and Linux (Bash):**
+### **For MacOS and Linux (Bash):**
 
 1. **Find the Process ID (PID)** of the process occupying the port.
 
@@ -31,7 +31,7 @@ If you're developing the DevCamper project, you might encounter situations where
    kill -9 12345
    ```
 
-#### **For Windows (Command Prompt):**
+### **For Windows (Command Prompt):**
 
 1. **Find the Process ID (PID)** of the process using the port.
 
@@ -58,7 +58,7 @@ If you're developing the DevCamper project, you might encounter situations where
    taskkill /PID 12345 /F
    ```
 
-#### **For Windows (PowerShell):**
+### **For Windows (PowerShell):**
 
 1. **Find the Process ID (PID)** of the process using PowerShell.
 
@@ -87,7 +87,7 @@ If you're developing the DevCamper project, you might encounter situations where
 
 ---
 
-### 2. Other Common Issues
+## 2. Other Common Issues
 
 (You can add more sections for different common problems in this part of the Troubleshooting Guide.)
 
